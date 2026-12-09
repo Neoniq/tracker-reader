@@ -1,0 +1,20 @@
+{
+  "name": "tracker-reader-marketplace",
+  "interface": {
+    "displayName": "Tracker Reader"
+  },
+  "plugins": [
+    {
+      "name": "tracker-reader",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

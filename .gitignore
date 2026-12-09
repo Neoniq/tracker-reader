@@ -1,0 +1,8 @@
+node_modules/
+checkpoints.sqlite*
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.env
+.env.*
+.vscode/

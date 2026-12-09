@@ -1,0 +1,6 @@
+{
+  "name": "tracker-reader",
+  "version": "0.1.0",
+  "description": "Read issue text, comments and selected images in a signed-in browser.",
+  "opencli": "^2.0.3"
+}

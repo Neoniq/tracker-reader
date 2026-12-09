@@ -1,0 +1,14 @@
+{
+  "name": "tracker-reader",
+  "version": "0.1.0",
+  "description": "Read issue descriptions, comments, and images through a signed-in browser.",
+  "requires_local_executor": true,
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Tracker Reader",
+    "shortDescription": "Read issues, comments, and images",
+    "category": "Productivity",
+    "capabilities": ["Read"]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "opencli-plugin-tracker-reader",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only OpenCLI site adapter for issue text and images.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "read": "opencli tracker-reader issue",
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "@jackwener/opencli": "^2.0.3"
+  },
+  "devDependencies": {
+    "@jackwener/opencli": "2.0.3"
+  }
+}
